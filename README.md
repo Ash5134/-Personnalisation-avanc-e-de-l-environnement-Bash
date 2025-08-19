@@ -25,12 +25,15 @@ Objectif : améliorer l’efficacité et le confort d’utilisation de l’envir
 
 ## 📂 Contenu du dépôt
 
-- `scripts/.bashrc_custom` → Fichier personnalisé pour enrichir `.bashrc`
-- `scripts/menu_interactif.sh` → Script de menu interactif  
-- `scripts/alias.sh` → Gestion des alias utiles  
-- `docs/` → Supports PDF (`script bash rc.pdf`, `rendu TP bashrc ssh.pdf`)  
+| Fichier | Description |
+|---------|-------------|
+| `Rendu TP bashrc ssh.pdf` | Rendu du TP avec explications et captures |
+| `Script bash rc.pdf` | Documentation du script bashrc |
+| `bashrcdevuser.sh` | Script de personnalisation de l’environnement pour l’utilisateur |
+| `scriptbashrcssh.sh` | Script Bash pour SSH et alias |
+| `scriptbashrcssh2.sh` | Version améliorée du script SSH avec menu interactif |
 
----
+--- 
 
 ## 🛠️ Compétences mises en œuvre
 
